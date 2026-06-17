@@ -1,21 +1,21 @@
-# Elytra V2
+# Elytra V2 - Module and Injector Source
 
 ![License](https://img.shields.io/badge/License-STS%201.0-green)
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue)
-![Language](https://img.shields.io/badge/Language-C%2B%2B17-orange)
+![Language](https://img.shields.io/badge/Language-C%2B%2B20-orange)
 ![Status](https://img.shields.io/badge/Status-Open%20Source-brightgreen)
 ![Version](https://img.shields.io/badge/Version-2.0-purple)
 
 Owned and made by Schlonny
 License: [STS 1.0](LICENSE) - Schlonny Tech Shared Source License
 
-A powerful Lua execution engine designed for Luau VM integration on Windows.
+**A powerful Polytoria Luau execution engine designed for Luau VM integration on Windows.**
 
 ## Important Notices
 
 Pipe connection and networking functionality has been removed from public releases to prevent leaking of internal systems. These features will be reimplemented in future updates.
 
-This project currently does not work on Polytoria out of the box. Users will need to fix and adapt it themselves for their specific target.
+**This project currently does not work on Polytoria out of the box. Users will need to fix and adapt it themselves for their specific target.**
 
 ## Overview
 
@@ -37,8 +37,9 @@ Elytra V2 is a sophisticated Lua execution environment that interfaces with the 
 - HTTP Support - GET/POST requests from within scripts
 
 ## Project Structure
-
+```txt
 native/win/src/
+
 ├── injector/
 │   ├── injector.cpp    - DLL injection system and process management
 │   └── injector.h      - Injector header definitions
@@ -52,16 +53,17 @@ native/win/src/
     ├── http.h          - HTTP module header
     ├── util.cpp        - Utility functions and helpers
     └── log.h           - Logging system with file and console output
-
+```
 ## Building
 
-Cross-compile from Linux using CMake with MinGW:
-
+Cross-compile from Linux using CMake with MinGW (Recommended) :
+```
 cd native/win/build
-cmake .. -DCMAKE_TOOLCHAIN_FILE=../mingw.cmake
+cmake ..
 make
+```
 
-Or build directly on Windows with Visual Studio and C++17 support.
+Or build directly on Windows with Visual Studio and C++20 support.
 
 ## Usage
 
@@ -81,4 +83,4 @@ Schlonny - [Schlonny Tech](https://github.com/Schlonny-Tech)
 
 ---
 
-Copyright 2026 Schlonny Tech. Some rights reserved.
+Copyright 2026 Schlonny Tech. All rights reserved.
