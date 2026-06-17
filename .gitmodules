@@ -1,0 +1,6 @@
+[submodule "native/win/deps/funchook"]
+	path = native/win/deps/funchook
+	url = https://github.com/author/funchook.git
+[submodule "native/win/deps/libmem"]
+	path = native/win/deps/libmem
+	url = https://github.com/author/libmem.git
