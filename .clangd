@@ -1,0 +1,25 @@
+CompileFlags:
+  Add:
+    - -std=c++20
+    - -fms-extensions
+    - -D_WIN32
+    - -D_WIN64
+    - -D_WIN32_WINNT=0x0600
+    - -DWINVER=0x0600
+    - -D_WINDOWS
+    - -DUNICODE
+    - -D_UNICODE
+    - -I/usr/x86_64-w64-mingw32/include
+    - -I/usr/x86_64-w64-mingw32/include/c++
+    - -I/usr/x86_64-w64-mingw32/include/c++/x86_64-w64-mingw32
+    - -I/usr/lib/gcc/x86_64-w64-mingw32/15.2.0/include
+    - -I/usr/lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed
+  Remove:
+    - -include
+    - windows.h
+CompilationDatabase: .
+Diagnostics:
+  Suppress:
+    - swap-binary-operands
+    - redefinition-different-typedef
+    - builtin-definition
